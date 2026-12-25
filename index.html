@@ -84,7 +84,8 @@
         <li>App usage times, ad requests, impressions, taps, video completions, reward events and technical diagnostics. Unity Ads also lists purchase history among the data it may process.</li>
       </ul>
       <p>These services use data to select and deliver ads, measure results, provide rewards, analyze performance, detect fraud and protect their services.</p>
-      <p id="ad-settings">The Android app includes the advertising ID permission. Ad selection can depend on your region, device privacy settings and the choices available through the ad provider. Ads may be personalized where permitted. You can review advertising controls in Android Settings by searching for “Ads”.</p>
+      <p id="ad-settings"><strong>From version 1.2.1, Moonthread requests non-personalized ads.</strong> Before initializing LevelPlay, the game signals that consent for personalization has not been granted, sends a do-not-sell or share request and asks LevelPlay to avoid using your advertising ID. Earlier test versions used LevelPlay’s default settings.</p>
+      <p>These settings do not stop all data processing. The Android app includes the advertising ID permission. Access by advertising services can depend on the SDK, Android version and device settings. You can review advertising controls in Android Settings by searching for “Ads”.</p>
       <p>See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s player privacy policy</a> for its controls and retention practices. Unity also provides data disclosures for <a href="https://docs.unity.com/en-us/grow/is-ads/legal-resources/google-data-safety-questionnaire">LevelPlay and ironSource</a> and <a href="https://docs.unity.com/en-us/ads-unity/4.22.0/privacy/developer-consent/disclosures/google-data-safety">Unity Ads</a>.</p>
     </section>
     <section id="premium">
